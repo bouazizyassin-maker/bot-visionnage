@@ -1,0 +1,9 @@
+{
+  "name": "bot-visionnage",
+  "main": "worker.js",
+  "compatibility_date": "2026-08-01",
+  "workers_dev": true,
+  "keep_vars": true,
+  // La base de données est créée automatiquement au premier déploiement
+  "d1_databases": [{ "binding": "DB", "database_name": "bot-visionnage" }]
+}
